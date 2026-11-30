@@ -12,6 +12,8 @@ The Accountability Alarm App allows users to create alarms and assign an account
 
 The program saves alarm outcomes and allows users to view their wake-up history.
 
+![System Diagram](docs/system-diagram.png)
+
 
 
 ## MVP Scope
@@ -184,4 +186,4 @@ The terminal MVP is implemented and has been tested from a fresh clone. The HTML
 
 ## Demo
 
-Video walkthrough: ADD HERE
+[Watch the video walkthrough](https://youtu.be/6uAg6K8eI8M)
