@@ -35,6 +35,7 @@ public class Alarm {
     }
 
     public boolean isDue(LocalDateTime currentTime) {
+        // Check for times that have already passed in case the background thread runs late.
         return !triggered && !confirmed && !missed
         && !scheduledTime.isAfter(currentTime);
     }
